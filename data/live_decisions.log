@@ -204,3 +204,7 @@
 2026-11-26T22:52:55.484649-05:00  ORDER sell 1.2939 AMZN @~257.90  (target 32%)
 2026-11-26T22:52:55.590960-05:00  tick done: 3 order(s), equity ~$89,300.36
 2026-11-27T22:39:19.762969-05:00  no new bars since last tick; holding
+2026-12-01T05:18:34.738613-05:00  ORDER sell 0.4921 AAPL @~349.08  (target 32%)
+2026-12-01T05:18:34.738706-05:00  ORDER sell 0.3174 MSFT @~498.45  (target 32%)
+2026-12-01T05:18:34.780917-05:00  ORDER sell 3.1088 AMZN @~257.25  (target 32%)
+2026-12-01T05:18:34.821532-05:00  tick done: 3 order(s), equity ~$90,421.87
