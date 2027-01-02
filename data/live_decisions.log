@@ -258,3 +258,4 @@
 2026-12-31T21:19:56.428512-05:00  ORDER sell 1.2460 AAPL @~341.62  (target 48%)
 2026-12-31T21:19:56.614052-05:00  ORDER sell 2.7922 AMZN @~272.80  (target 48%)
 2026-12-31T21:19:56.804039-05:00  tick done: 2 order(s), equity ~$82,208.42
+2027-01-01T21:20:47.667924-05:00  no new bars since last tick; holding
